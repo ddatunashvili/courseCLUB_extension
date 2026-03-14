@@ -1,0 +1,18 @@
+couse-filter/
+│
+├── src/
+│   ├── background.js
+│   ├── contentScript.js
+│   ├── popup/
+│   │   ├── popup.html
+│   │   ├── popup.js
+│   │   ├── popup.css
+│   ├── icons/
+│   ├── style.css
+│   └── manifest.json
+│
+├── dist/                  # For the build output
+│
+├── package.json
+├── webpack.config.js      # (if using Webpack)
+└── .gitignore
